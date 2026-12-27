@@ -12,6 +12,7 @@ Outside my professional work, I build practical, local-first tools that make AI 
 
 | Project | Description | Technology |
 |---|---|---|
+| [JoinMask](https://github.com/Aneeshg-del/joinmask) · [Live demo](https://joinmask.pages.dev/) | Browser-local relational CSV masking studio with preserved joins, verification and privacy-conscious exports. | TypeScript, Web Workers, Web Crypto |
 | [FRIDAY for macOS](https://github.com/Aneeshg-del/friday-macos) | Native macOS personal assistant with voice interaction, local commands and optional AI providers. Currently in public beta. | Swift, SwiftUI, AppKit |
 | [Agent Handoff Kit](https://github.com/Aneeshg-del/agent-handoff-kit) | Developing structured, reproducible handoffs between AI coding agents and human maintainers. | Python, Git |
 | [macOS Toolkit](https://github.com/Aneeshg-del/macos-toolkit) | Read-only system diagnostics, privacy-filtered reports and safe cleanup previews. | Bash |
