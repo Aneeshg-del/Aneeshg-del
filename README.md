@@ -38,6 +38,12 @@ I approach software development with a program management mindset:
 
 My projects explore how AI-assisted development can be made safer, more structured and more resource-conscious without sacrificing human accountability.
 
+## Selected technical work
+
+- **[Cross-agent handoff case study](https://github.com/Aneeshg-del/agent-handoff-kit/blob/main/docs/CROSS-TOOL-CASE-STUDY.md):** Antigravity → ChatGPT/Codex-assisted continuation of a synthetic Python CSV tool. The 571-byte Git snapshot matched exactly, the staged fixture was preserved, and the regression suite grew from 10 to 16 passing tests.
+- **[Ollama API documentation](https://github.com/ollama/ollama/pull/21022)** and **[Ollama JavaScript SDK types](https://github.com/ollama/ollama-js/pull/370):** proposed optional runner metadata support based on Local AI Manager integration work. Both PRs are open and awaiting upstream maintainer review.
+- **[Independent upstream validation](https://github.com/ollama/ollama-js/pull/322#issuecomment-8283551035):** reproduced an npm lockfile installation failure and verified another contributor's proposed fix on Apple Silicon, including 48 passing tests.
+
 ## Collaboration
 
 I'm interested in collaborating on local AI, developer productivity, macOS utilities and practical agentic workflows.
